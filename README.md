@@ -9,6 +9,7 @@ Images and GIFs for the READMEs of my public projects, kept here so the project 
 | [tictactoe](tictactoe) | [JavaScript-Game-TicTacToe](https://github.com/RedCarpG/JavaScript-Game-TicTacToe) |
 | [website_chat_room_demo](website_chat_room_demo) | [Website-Chat_Demo](https://github.com/RedCarpG/Website-Chat_Demo) |
 | [website_portfolio](website_portfolio) | [RedCarpG.github.io](https://github.com/RedCarpG/RedCarpG.github.io) |
+| [chroniq](chroniq) | [ChroniQ](https://github.com/RedCarpG/ChroniQ): page screenshots in the README (1440x1000; how they are taken: `docs/screenshots.md` there) and `legacy/` for the old version's notes |
 | [PupaAI.png](PupaAI.png) | [cirra-discord](https://github.com/RedCarpG/cirra-discord) |
 | [brand](brand) | My profile and the portfolio site: `banner.png` (profile README header, 2560x720) and `social.png` (link preview, 1280x640) |
 | [thumbs](thumbs) | Project thumbnails for the profile README, all 640x400 |
