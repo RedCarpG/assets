@@ -8,7 +8,7 @@ Images and GIFs for the READMEs of my public projects, kept here so the project 
 | [bebarball](bebarball) | [Python-Pygame-Bebarball](https://github.com/RedCarpG/Python-Pygame-Bebarball) |
 | [tictactoe](tictactoe) | [JavaScript-Game-TicTacToe](https://github.com/RedCarpG/JavaScript-Game-TicTacToe) |
 | [website_chat_room_demo](website_chat_room_demo) | [Website-Chat_Demo](https://github.com/RedCarpG/Website-Chat_Demo) |
-| [website_portfolio](website_portfolio) | [Website-Portfolio](https://github.com/RedCarpG/Website-Portfolio) |
+| [website_portfolio](website_portfolio) | [RedCarpG.github.io](https://github.com/RedCarpG/RedCarpG.github.io) |
 | [PupaAI.png](PupaAI.png) | [cirra-discord](https://github.com/RedCarpG/cirra-discord) |
 | [brand](brand) | My profile and the portfolio site: `banner.png` (profile README header, 2560x720) and `social.png` (link preview, 1280x640) |
 | [thumbs](thumbs) | Project thumbnails for the profile README, all 640x400 |
@@ -20,4 +20,4 @@ Link images with `https://raw.githubusercontent.com/RedCarpG/assets/main/<path>`
 - Keep the file name once a README links to it: replace the file instead of renaming it.
 - Screenshots: 1440x900. Thumbnails: 640x400. Link previews: 1280x640.
 - The banner and link preview are drawn from the ink-wash scene of the portfolio site
-  ([Website-Portfolio](https://github.com/RedCarpG/Website-Portfolio), `src/assets/svg`).
+  ([RedCarpG.github.io](https://github.com/RedCarpG/RedCarpG.github.io), `src/assets/svg`).
