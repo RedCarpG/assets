@@ -13,7 +13,7 @@ Images and GIFs for the READMEs of my public projects, kept here so the project 
 | [PupaAI.png](PupaAI.png) | [cirra-discord](https://github.com/RedCarpG/cirra-discord) |
 | [brand](brand) | My profile and the portfolio site: `banner.png` (profile README header, 2560x720) and `social.png` (link preview, 1280x640) |
 | [thumbs](thumbs) | Project thumbnails for the profile README, all 640x400 |
-| [artloom-style-recipes](artloom-style-recipes) | [artloom-style-recipes](https://github.com/RedCarpG/artloom-style-recipes) (画风配方簿 ArtLoom): page screenshots taken on throwaway example data (1280 wide), and `pixel-*.png` sample output of the author's own character |
+| [artloom-style-recipes](artloom-style-recipes) | [artloom-style-recipes](https://github.com/RedCarpG/artloom-style-recipes): page screenshots taken on throwaway example data (1280 wide), and `pixel-*.png` sample output of the author's own character |
 | [qiping](qiping) | [QiPing](https://github.com/RedCarpG/QiPing) (棋枰): screenshots of the web version (1200x780, JPEG) and two GIFs (a stone placed from the bowl, the xiangqi win animation) |
 
 Link images with `https://raw.githubusercontent.com/RedCarpG/assets/main/<path>`.
